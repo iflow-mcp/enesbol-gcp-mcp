@@ -62,24 +62,9 @@ async def gcp_lifespan(server) -> AsyncIterator[Dict[str, Any]]:
     finally:
         logger.info("Shutting down GCP MCP server...")
 
-
-# Create the global MCP instance
 mcp = FastMCP(
     "GCP Manager",
-    description="Manage Google Cloud Platform Resources",
     lifespan=gcp_lifespan,
-    dependencies=[
-        "mcp>=1.0.0",
-        "google-cloud-bigquery",
-        "google-cloud-storage",
-        "google-cloud-run",
-        "google-cloud-artifact-registry",
-        "google-cloud-logging",
-        "python-dotenv",
-        "google-cloud-monitoring",
-        "google-cloud-compute",
-        "google-cloud-build",
-    ],
 )
 
 

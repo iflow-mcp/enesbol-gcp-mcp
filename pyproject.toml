@@ -1,9 +1,9 @@
 [project]
-name = "gcp-mcp-server"
+name = "iflow-mcp_enesbol-gcp-mcp-server"
 version = "0.1.0"
 description = "A Model Context Protocol server that provides access to Google Cloud Platform services, enabling LLMs to manage and interact with GCP resources."
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 
 dependencies = [
     "mcp[cli]>=1.0.0",
@@ -29,4 +29,4 @@ build-backend = "hatchling.build"
 packages = ["src/gcp_mcp"]
 
 [project.scripts]
-gcp-mcp-server = "gcp_mcp.main:main"
+iflow-mcp_enesbol-gcp-mcp-server = "gcp_mcp.main:main"
